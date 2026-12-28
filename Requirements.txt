@@ -1,0 +1,6 @@
+sentence-transformers>=3.0
+datasets
+scikit-learn
+pandas
+numpy
+torch
