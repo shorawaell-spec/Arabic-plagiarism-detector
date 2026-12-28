@@ -1,0 +1,1 @@
+# Arabic-plagiarism-detector
